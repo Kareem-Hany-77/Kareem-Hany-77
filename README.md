@@ -1,34 +1,22 @@
-# Hi 👋! I’m Kareem Hany
+## Hi 👋! I'm Kareem Hany
 
-Flutter Mobile App Developer 📱 | Computer Science & AI Student 🎓 | Problem Solver 💡
+### Flutter Mobile App Developer 📱 | Computer Science & AI Student 🎓 | Problem Solver 💡
 
-<p align=“center”>
-  <img src=“https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&width=500&lines=Building+Complete+Mobile+Apps;Firebase+%7C+REST+APIs+%7C+Dart;Turning+Ideas+Into+Working+Products” />
+<p align="center">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExd3FjbHJkM2V1b2U3NGVraHR4OGU5YzBwcmJsaXcxNGZrczFiZW5zNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/E89xxATM4iZoPdr6Tb/giphy.gif" width="300" />
 </p>
 
-🎓 Student at Fayoum University · 💼 Freelance developer · 🤝 Building Hayah, my graduation project
+🎓 Student at Fayoum University · 💼 Freelance developer · 🤝 Building **Hayah**, my graduation project
 
-<p>
-  <img src=“https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white” />
-  <img src=“https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white” />
-  <img src=“https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black” />
-  <img src=“https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white” />
-  <img src=“https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white” />
-  <img src=“https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white” />
-</p>
+[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="flutter logo" width="45" height="45"/>](https://flutter.dev)
+[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" alt="dart logo" width="45" height="45"/>](https://dart.dev)
+[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="firebase logo" width="45" height="45"/>](https://firebase.google.com)
+[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="cplusplus logo" width="45" height="45"/>](https://isocpp.org)
+[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="python logo" width="45" height="45"/>](https://python.org)
+[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="git logo" width="45" height="45"/>](https://git-scm.com)
 
-<p>
-  <a href=“https://linkedin.com/in/kareem-hany-608670387”>
-    <img src=“https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white” />
-  </a>
-  <a href=“https://github.com/Kareem-Hany-77”>
-    <img src=“https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white” />
-  </a>
-  <a href=“mailto:kareem.2006.net@gmail.com”>
-    <img src=“https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white” />
-  </a>
-</p>
+[![linkedin logo](https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge)](https://linkedin.com/in/kareem-hany-608670387)
+[![gmail logo](https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&style=for-the-badge)](mailto:kareem.2006.net@gmail.com)
+[![github logo](https://img.shields.io/static/v1?message=GitHub&logo=github&label=&color=181717&logoColor=white&style=for-the-badge)](https://github.com/Kareem-Hany-77)
 
-<p align=“center”>
-  <img src=“https://github-readme-stats.vercel.app/api?username=Kareem-Hany-77&show_icons=true&theme=tokyonight&hide_border=true” />
-</p>
+![](https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt)
