@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E5BFF,35:36BCF7,70:8A2BE2,100:E53935&height=120&section=header" width="100%" />
 
 <h1 align="center">Hi 👋! I'm Kareem Hany</h1>
 
@@ -45,4 +45,4 @@
   </a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E5BFF,35:36BCF7,70:8A2BE2,100:E53935&height=100&section=footer" width="100%" />
