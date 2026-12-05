@@ -40,7 +40,9 @@
   <a href="mailto:kareem.2006.net@gmail.com">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&style=for-the-badge" />
   </a>
-  <img src="https://img.shields.io/static/v1?message=mafia77h&logo=discord&label=&color=5865F2&logoColor=white&style=for-the-badge" />
+  <a href="https://discord.com/users/1304867572742881305">
+    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=5865F2&logoColor=white&style=for-the-badge" />
+  </a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
