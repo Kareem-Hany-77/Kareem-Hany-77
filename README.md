@@ -8,6 +8,8 @@
   🎓 Fayoum University &nbsp;·&nbsp; 💼 Freelance Developer &nbsp;·&nbsp; 🤝 Building <b>Hayah</b>, my graduation project
 </p>
 
+<h2 align="center">🛠 Skills</h2>
+
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter" width="45" height="45" />&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" alt="Dart" width="45" height="45" />&nbsp;&nbsp;&nbsp;&nbsp;
@@ -23,10 +25,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL" width="45" height="45" />&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" width="45" height="45" />&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" width="45" height="45" />
-</p>
-
-<p align="center">
-  <b>Flutter · Dart · Firebase · Cloud Firestore · REST APIs · OOP · Data Structures · Algorithms</b>
 </p>
 
 <h2 align="center">🔗 Let's Connect</h2>
