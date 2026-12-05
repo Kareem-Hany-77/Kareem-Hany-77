@@ -1,6 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Kareem%20Hany&fontSize=50&fontColor=ffffff&desc=Flutter%20Developer%20%7C%20CS%20%26%20AI%20Student&descSize=20" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header" width="100%" />
 
-<h3 align="center">I turn ideas into mobile apps 🚀</h3>
+<h1 align="center">Hi 👋! I'm Kareem Hany</h1>
+
+<h3 align="center">Flutter Mobile App Developer 📱 | Computer Science & AI Student 🎓 | Problem Solver 💡</h3>
 
 <p align="center">
   🎓 Fayoum University &nbsp;·&nbsp; 💼 Freelance Developer &nbsp;·&nbsp; 🤝 Building <b>Hayah</b>, my graduation project
