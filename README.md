@@ -1,22 +1,25 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header" width="100%" />
 
-<h1>Hi 👋! I'm Kareem Hany</h1>
+<h1 align="center">Hi 👋! I'm Kareem Hany</h1>
 
-<h3>Flutter Mobile App Developer 📱 | Computer Science & AI Student 🎓 | Problem Solver 💡</h3>
+<h3 align="center">Flutter Mobile App Developer 📱 | Computer Science & AI Student 🎓 | Problem Solver 💡</h3>
 
-<p>
+<p align="center">
   🎓 Fayoum University &nbsp;·&nbsp; 💼 Freelance Developer &nbsp;·&nbsp; 🤝 Building <b>Hayah</b>, my graduation project
 </p>
 
-<h2>🛠 Skills</h2>
+<h2 align="center">🛠 Skills</h2>
 
-<p>
+<p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter" width="45" height="45" />&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" alt="Dart" width="45" height="45" />&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase" width="45" height="45" />&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" width="45" height="45" />&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" width="45" height="45" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="45" height="45" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="45" height="45" />
+</p>
+
+<p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" width="45" height="45" />&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" width="45" height="45" />&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL" width="45" height="45" />&nbsp;&nbsp;&nbsp;&nbsp;
@@ -24,13 +27,13 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" width="45" height="45" />
 </p>
 
-<p>
+<p align="center">
   <b>Flutter · Dart · Firebase · Cloud Firestore · REST APIs · OOP · Data Structures · Algorithms</b>
 </p>
 
-<h2>🔗 Let's Connect</h2>
+<h2 align="center">🔗 Let's Connect</h2>
 
-<p>
+<p align="center">
   <a href="https://linkedin.com/in/kareem-hany-608670387">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" />
   </a>
