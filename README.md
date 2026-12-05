@@ -27,6 +27,10 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" width="45" height="45" />
 </p>
 
+<p align="center">
+  <b>Flutter · Dart · Firebase · Cloud Firestore · REST APIs · OOP · Data Structures · Algorithms</b>
+</p>
+
 <h2 align="center">🔗 Let's Connect</h2>
 
 <p align="center">
